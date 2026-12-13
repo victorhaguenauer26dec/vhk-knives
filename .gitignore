@@ -1,0 +1,14 @@
+*
+!.gitignore
+!README.md
+!build-gallery.ps1
+!app.js
+!gallery-data.js
+!index.html
+!styles.css
+!assets/
+!assets/images/
+!assets/images/**
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml

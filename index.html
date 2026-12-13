@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171a19">
+    <meta name="description" content="VHK Knives — le travail d’un coutelier amateur : couteaux, essais, cuir et vie d’atelier.">
+    <title>VHK Knives — Coutelier amateur</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="gallery-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="VHK Knives, accueil">
+        <span class="brand-mark" aria-hidden="true"><span class="logo-letters">VH<span>K</span></span><span class="logo-knives">NIVES</span></span>
+        <span class="brand-name">COUTELIER AMATEUR</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span class="visually-hidden">Ouvrir le menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#collection">Les couteaux</a>
+        <a href="#collection" data-nav-category="leather">Le cuir</a>
+        <a href="#collection" data-nav-category="workshop">L’atelier</a>
+        <a class="nav-note" href="#demarche">La démarche <span>↘</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-showcase">
+          <div class="hero-orbit" aria-label="Huit couteaux entourent le logo VHK">
+            <img class="hero-composition" src="assets/images/presentation-couteaux.png" alt="Huit couteaux disposés en cercle autour du logo VHK">
+            <div class="hero-center-mark" aria-hidden="true">
+              <span class="hero-center-letters">VH<span>K</span></span>
+            </div>
+          </div>
+          <a class="text-link" href="#collection">Découvrir le travail <span>↘</span></a>
+        </div>
+      </section>
+
+      <section class="intro-strip" id="demarche">
+        <p class="eyebrow">APPRENDRE EN FAISANT</p>
+        <p class="intro-statement">Je façonne, j’essaie,<br><em>j’apprends à chaque pièce.</em></p>
+        <p class="intro-aside">La coutellerie est pour moi une pratique d’atelier : travailler l’acier, façonner un manche, fabriquer un étui et progresser projet après projet.<br><a class="intro-contact" href="mailto:haguenauer.contact@gmail.com">haguenauer.contact@gmail.com</a></p>
+      </section>
+
+      <section class="collection-section" id="collection">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> MES PROJETS & MES ESSAIS</p>
+            <h2>Mon travail.</h2>
+          </div>
+          <p class="section-intro">Couteaux, pièces de cuir, essais et moments d’atelier : un aperçu personnel de ma pratique de coutelier amateur.</p>
+        </div>
+
+        <div class="collection-toolbar">
+          <div class="category-tabs" role="tablist" aria-label="Choisir une galerie">
+            <button class="category-tab is-active" id="tab-knives" type="button" role="tab" aria-selected="true" aria-controls="gallery" data-category="knives">Couteaux <span data-count="knives"></span></button>
+            <button class="category-tab" id="tab-leather" type="button" role="tab" aria-selected="false" aria-controls="gallery" data-category="leather">Cuir <span data-count="leather"></span></button>
+            <button class="category-tab" id="tab-workshop" type="button" role="tab" aria-selected="false" aria-controls="gallery" data-category="workshop">Atelier & photos <span data-count="workshop"></span></button>
+          </div>
+          <p class="gallery-hint"><span class="hint-dot"></span> Appuyer sur une pièce pour la découvrir</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery" role="tabpanel" aria-labelledby="tab-knives"></div>
+        <div class="gallery-empty" id="gallery-empty" hidden>Les images de cette galerie ne sont pas disponibles.</div>
+        <div class="gallery-footer"><span id="gallery-total"></span><span>COUTELIER AMATEUR · DE PROJET EN PROJET</span></div>
+      </section>
+
+      <section class="closing-note">
+        <div class="closing-mark" aria-label="VHK Knives"><span class="logo-letters">VH<span>K</span></span><span class="logo-knives">NIVES</span></div>
+        <div>
+          <p class="eyebrow">MON ATELIER, MA PASSION</p>
+          <p class="closing-copy">Des projets personnels.<br><em>Le plaisir de faire.</em></p>
+        </div>
+        <a class="round-link" href="#accueil" aria-label="Retour en haut de page">↑</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#accueil" aria-label="VHK Knives, accueil"><span class="logo-letters">VH<span>K</span></span><span class="footer-knives">NIVES</span></a>
+      <p>Coutelier amateur · Couteaux, cuir & atelier</p>
+      <a href="#accueil">Retour en haut ↑</a>
+      <small>© <span id="year"></span> VHK Knives</small>
+    </footer>
+
+    <dialog class="detail-dialog" aria-label="Détail de la pièce">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <div class="dialog-media">
+        <img class="dialog-image" src="" alt="">
+        <button class="dialog-arrow dialog-prev" type="button" aria-label="Image précédente">←</button>
+        <button class="dialog-arrow dialog-next" type="button" aria-label="Image suivante">→</button>
+        <span class="dialog-counter"></span>
+      </div>
+      <div class="dialog-info">
+        <p class="eyebrow dialog-kicker"></p>
+        <h2 class="dialog-title"></h2>
+        <p class="dialog-description"></p>
+        <dl class="dialog-specs"></dl>
+        <div class="dialog-thumbnails" aria-label="Choisir une image"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
