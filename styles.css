@@ -97,7 +97,7 @@ button { cursor: pointer; }
 .round-link { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--rust); transition: background .2s ease, color .2s ease; }
 .round-link:hover { background: var(--rust); color: white; }
 .site-footer { display: grid; grid-template-columns: 1fr 1.4fr 1fr auto; align-items: center; gap: 20px; padding: 25px 9.5%; border-top: 1px solid var(--line); color: var(--muted); font-size: 9px; }
-.footer-brand { display: inline-flex; align-items: baseline; gap: 5px; color: var(--ink); }
+.footer-brand { display: inline-flex; align-items: baseline; gap: 5px; justify-self: start; white-space: nowrap; color: var(--ink); }
 .footer-brand .logo-letters { font-size: 23px; }
 .footer-knives { color: var(--rust); font-size: 7px; font-weight: 700; letter-spacing: .18em; }
 .site-footer p { margin: 0; }
